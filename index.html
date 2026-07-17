@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Estatuto &amp; Co. | Advocacia de Prestígio</title>
+<!-- Google Fonts: Playfair Display for Serifs, Inter for Sans-serif -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#000000",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#0d1c32",
+                    "surface": "#fbf9fb",
+                    "outline": "#75777e",
+                    "primary-container": "#0d1c32",
+                    "on-error": "#ffffff",
+                    "on-background": "#1b1b1d",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f2f0f2",
+                    "on-primary-fixed-variant": "#39475f",
+                    "primary-fixed": "#d6e3ff",
+                    "outline-variant": "#c5c6cd",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#eae7ea",
+                    "on-surface": "#1b1b1d",
+                    "secondary-fixed": "#ffdea5",
+                    "on-primary-container": "#76849f",
+                    "secondary-container": "#fed488",
+                    "secondary-fixed-dim": "#e9c176",
+                    "background": "#fbf9fb",
+                    "surface-container-highest": "#e4e2e4",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-secondary-container": "#785a1a",
+                    "secondary": "#775a19",
+                    "surface-container": "#efedef",
+                    "inverse-primary": "#b9c7e4",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "surface-tint": "#515f78",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed": "#261900",
+                    "tertiary-container": "#1b1c1c",
+                    "surface-variant": "#e4e2e4",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#44474d",
+                    "surface-container-low": "#f5f3f5",
+                    "on-tertiary-container": "#858383",
+                    "surface-bright": "#fbf9fb",
+                    "inverse-surface": "#303032",
+                    "tertiary-fixed": "#e4e2e1",
+                    "primary": "#000000",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-dim": "#dbd9db",
+                    "primary-fixed-dim": "#b9c7e4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1200px",
+                    "section-gap": "80px",
+                    "margin-desktop": "48px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "caption": ["Inter"],
+                    "headline-md": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #F9F9F9; }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0) 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .luxury-shadow {
+            box-shadow: 0 10px 30px rgba(10, 25, 47, 0.05);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #775a19 !important;
+            box-shadow: 0 0 0 1px #775a19;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm h-20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-full">
+<div class="flex items-center gap-4 cursor-pointer active:opacity-70">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="gavel">gavel</span>
+<span class="font-headline-sm text-headline-sm tracking-widest text-primary">ESTATUTO &amp; CO.</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center h-full">
+<a class="text-secondary font-bold border-b-2 border-secondary h-full flex items-center px-2 transition-colors duration-300" href="#">Início</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#areas">Áreas de Atuação</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#sobre">Sobre Nós</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#contato">Contato</a>
+</nav>
+<div class="md:hidden cursor-pointer active:opacity-70">
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[751px] w-full overflow-hidden flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, high-angle interior shot of a prestigious legal office at dusk. The room features dark walnut wood paneling, a large polished mahogany desk with a brass gavel sitting on a leather pad, and a background of floor-to-ceiling windows overlooking a modern city skyline with soft amber lights. The atmosphere is quiet, powerful, and impeccably organized with a luxurious navy and gold color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoHnC7rsNcaYSSAV-PIh69IH9_o-X2XvkFa-2m-qzsNvd7cyhaFRhD7zNGIjZeTB-FO-CFGsVMHrqjLeeuxCPtHuNakRco7Oj19clTLrgklJLKbiCXY5EpL3NqSgVlZMXddX5wTg3abl1iyuOcs4RSFP9HARSAaroKYwb__ioX_gt4esDtaeQmGA3MR7WgOE5OI6Frc0K0VVGgIfTI_iKRLXTV5J3ulJRZCs4JAjQLkORe7soKoEmtdTYtbDaSbaLiIj0d8OOe3zI')"></div>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full text-white">
+<div class="max-w-2xl animate-fade-in-up">
+<span class="font-label-md text-label-md text-secondary-fixed mb-4 block uppercase tracking-widest">Compromisso com a Verdade</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-on-secondary">Justiça e Excelência em cada detalhe</h1>
+<p class="font-body-lg text-body-lg mb-10 opacity-90 leading-relaxed max-w-lg">
+                        Fundamentados na ética e na precisão técnica, oferecemos soluções jurídicas de alto nível para questões complexas.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-white px-8 py-4 font-label-md text-label-md uppercase hover:bg-secondary-container hover:text-on-secondary-container transition-all duration-300 rounded-sm luxury-shadow">
+                            Fale com um Especialista
+                        </button>
+<button class="border border-white text-white px-8 py-4 font-label-md text-label-md uppercase hover:bg-white hover:text-primary transition-all duration-300 rounded-sm">
+                            Conheça o Escritório
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Practice Areas Section -->
+<section class="py-section-gap bg-surface" id="areas">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Áreas de Atuação</h2>
+<div class="w-16 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-white p-8 border border-outline-variant luxury-shadow hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 block" data-icon="gavel">gavel</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 group-hover:text-secondary transition-colors">Direito Civil</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Assessoria completa em contratos, responsabilidade civil e direitos reais com foco em proteção patrimonial.</p>
+<a class="font-label-md text-label-md text-secondary uppercase flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Saiba Mais <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 border border-outline-variant luxury-shadow hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 block" data-icon="work">work</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 group-hover:text-secondary transition-colors">Direito do Trabalho</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Consultoria preventiva e contenciosa estratégica para empresas e executivos de alto escalão.</p>
+<a class="font-label-md text-label-md text-secondary uppercase flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Saiba Mais <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 border border-outline-variant luxury-shadow hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 block" data-icon="business_center">business_center</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 group-hover:text-secondary transition-colors">Direito Empresarial</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Suporte jurídico em fusões, aquisições e estruturação societária para o crescimento sustentável do seu negócio.</p>
+<a class="font-label-md text-label-md text-secondary uppercase flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Saiba Mais <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+<!-- Card 4 -->
+<div class="bg-white p-8 border border-outline-variant luxury-shadow hover:border-secondary transition-colors duration-300 group">
+<span class="material-symbols-outlined text-secondary text-4xl mb-6 block" data-icon="family_restroom">family_restroom</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-4 group-hover:text-secondary transition-colors">Direito de Família</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Atendimento humanizado em processos de sucessão, planejamento sucessório e resoluções familiares complexas.</p>
+<a class="font-label-md text-label-md text-secondary uppercase flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Saiba Mais <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="py-section-gap overflow-hidden" id="sobre">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 items-center gap-16">
+<div class="relative">
+<div class="w-full aspect-[4/5] bg-cover bg-center luxury-shadow border border-outline-variant" data-alt="A black and white portrait of a senior attorney in a bespoke navy suit, standing confidently in a bright, modern office corridor with minimalist glass partitions. The lighting is soft and professional, emphasizing wisdom and authority. The aesthetic is sophisticated, reflecting a legacy of legal excellence and tradition." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_3yTrU6Ix_QVA8BYqqOv5h7TOjnaeNhJTAQk8CkLNpvsL8TGYiCnhSXEnyKggv1J_CwqzbB3-witQaW2j_dD5p7CnBBEk5Fj98Kwr44N_ZyKa6EBYZQukN2NcpQ7VNTSsZDxNb6TkMxk7K24gzeNe3VBSD2nxGp2hpm3iNKunboH-0q-MebksN_WKnMswLt-Gqtw_mfM8US1bZephqNOGTYyYfc_WOAqzyEErVDBsQINknPo_KBGdWcDltVfFGqYpuxJEf5ntK50')"></div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-secondary p-8 hidden lg:flex flex-col justify-center text-white">
+<span class="text-4xl font-bold font-headline-sm">25+</span>
+<span class="font-label-md uppercase">Anos de História</span>
+</div>
+</div>
+<div>
+<span class="font-label-md text-label-md text-secondary mb-4 block uppercase tracking-widest">Nossa Herança</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Tradição que molda o futuro do direito.</h2>
+<p class="font-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        Fundado em 1998, o escritório Estatuto &amp; Co. nasceu com a missão de elevar o padrão da advocacia brasileira. Nossa história é marcada pela defesa intransigente dos interesses de nossos clientes e pela construção de teses jurídicas inovadoras que se tornaram referência em tribunais superiores.
+                    </p>
+<p class="font-body-md text-on-surface-variant mb-8 leading-relaxed">
+                        Acreditamos que cada caso exige uma abordagem artesanal. Nossa equipe combina décadas de experiência com uma visão moderna das transformações globais, garantindo agilidade e segurança jurídica em um cenário cada vez mais volátil.
+                    </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3 font-body-md text-primary">
+<span class="w-2 h-2 bg-secondary"></span> Atendimento Personalizado
+                        </li>
+<li class="flex items-center gap-3 font-body-md text-primary">
+<span class="w-2 h-2 bg-secondary"></span> Ética e Transparência Absoluta
+                        </li>
+<li class="flex items-center gap-3 font-body-md text-primary">
+<span class="w-2 h-2 bg-secondary"></span> Foco em Resultados de Alto Impacto
+                        </li>
+</ul>
+<button class="border-b-2 border-secondary text-primary font-bold pb-1 hover:text-secondary transition-all">Veja nossa trajetória completa</button>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap bg-surface" id="contato">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="bg-white p-8 md:p-16 border border-outline-variant luxury-shadow grid grid-cols-1 lg:grid-cols-3 gap-16">
+<div class="lg:col-span-1">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Agende uma Consulta</h2>
+<p class="font-body-md text-on-surface-variant mb-10">
+                            Nossos especialistas estão prontos para analisar sua demanda com a discrição e profundidade que ela merece.
+                        </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="location_on">location_on</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary uppercase mb-1">Escritório Central</h4>
+<p class="font-body-md text-on-surface-variant">Av. da Justiça, 1000, 15º Andar<br/>São Paulo, SP</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary" data-icon="phone">phone</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary uppercase mb-1">Contato Direto</h4>
+<p class="font-body-md text-on-surface-variant">+55 (11) 3456-7890<br/>contato@estatuto.co</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase" for="name">Nome Completo</label>
+<input class="bg-surface-container border border-outline-variant p-4 font-body-md" id="name" placeholder="Ex: João da Silva" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase" for="email">E-mail Corporativo</label>
+<input class="bg-surface-container border border-outline-variant p-4 font-body-md" id="email" placeholder="email@empresa.com" type="email"/>
+</div>
+<div class="flex flex-col gap-2 md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface-variant uppercase" for="message">Sua Mensagem</label>
+<textarea class="bg-surface-container border border-outline-variant p-4 font-body-md" id="message" placeholder="Como podemos ajudar?" rows="5"></textarea>
+</div>
+<div class="md:col-span-2">
+<button class="w-full bg-primary text-white py-5 font-label-md text-label-md uppercase hover:bg-secondary transition-all duration-300" type="submit">
+                                    Enviar Solicitação
+                                </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-tertiary-container text-on-tertiary-container w-full py-section-gap border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Brand & Info -->
+<div class="flex flex-col gap-6">
+<span class="font-headline-sm text-headline-sm text-on-tertiary-fixed tracking-widest">ESTATUTO &amp; CO.</span>
+<p class="font-body-md opacity-80 max-w-xs">Excelência jurídica para clientes que exigem resultados excepcionais e atendimento personalizado.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed-dim transition-all" data-icon="public">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed-dim transition-all" data-icon="work">work</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-secondary-fixed-dim transition-all" data-icon="groups">groups</span>
+</div>
+</div>
+<!-- Quick Links -->
+<div class="flex flex-col gap-6">
+<h4 class="font-label-md text-label-md uppercase text-secondary-fixed tracking-widest">Acesso Rápido</h4>
+<nav class="flex flex-col gap-4">
+<a class="font-body-md text-on-tertiary-container opacity-80 hover:text-secondary-fixed-dim transition-all" href="#">Início</a>
+<a class="font-body-md text-on-tertiary-container opacity-80 hover:text-secondary-fixed-dim transition-all" href="#">Áreas de Atuação</a>
+<a class="font-body-md text-on-tertiary-container opacity-80 hover:text-secondary-fixed-dim transition-all" href="#">Sobre Nós</a>
+<a class="font-body-md text-on-tertiary-container opacity-80 hover:text-secondary-fixed-dim transition-all" href="#">Jurisprudência</a>
+<a class="font-body-md text-on-tertiary-container opacity-80 hover:text-secondary-fixed-dim transition-all" href="#">Contato</a>
+</nav>
+</div>
+<!-- Newsletter/CTA -->
+<div class="flex flex-col gap-6">
+<h4 class="font-label-md text-label-md uppercase text-secondary-fixed tracking-widest">Informativo Jurídico</h4>
+<p class="font-body-md opacity-80">Receba atualizações importantes e análises de jurisprudência mensalmente.</p>
+<div class="flex">
+<input class="bg-white/10 border border-white/20 p-3 flex-grow text-white focus:border-secondary-fixed outline-none" placeholder="Seu e-mail" type="email"/>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-4 hover:bg-secondary-fixed-dim transition-all">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-16 pt-8 border-t border-white/10 text-center">
+<p class="font-caption opacity-60">© 2024 Estatuto &amp; Co. Advocacia de Prestígio. Todos os direitos reservados.</p>
+</div>
+</footer>
+<!-- Interactive Scroll Logic -->
+<script>
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('luxury-shadow');
+                header.classList.replace('h-20', 'h-16');
+            } else {
+                header.classList.remove('luxury-shadow');
+                header.classList.replace('h-16', 'h-20');
+            }
+        });
+
+        // Simple smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
